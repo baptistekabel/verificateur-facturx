@@ -1,0 +1,17 @@
+{
+  "name": "verificateur-facturx",
+  "version": "1.0.0",
+  "description": "Vérificateur Factur-X gratuit et open source : extrait le XML d'une facture Factur-X (PDF/A-3) et contrôle les règles EN 16931 et les mentions françaises de la facture électronique. Node et navigateur, sans dépendance.",
+  "type": "module",
+  "main": "./src/verifier.js",
+  "exports": { ".": "./src/verifier.js", "./pdf": "./src/pdf.js" },
+  "bin": { "verificateur-facturx": "./src/cli.js" },
+  "files": ["src", "exemples", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "keywords": ["factur-x", "facturx", "facture-electronique", "en16931", "cii", "zugferd", "e-invoicing", "pdf-a-3", "xml", "france", "dgfip", "invoice"],
+  "author": "Lebak (https://lebak.fr)",
+  "homepage": "https://lebak.fr/verifier-facture-electronique/",
+  "repository": { "type": "git", "url": "git+https://github.com/baptistekabel/verificateur-facturx.git" },
+  "bugs": { "url": "https://github.com/baptistekabel/verificateur-facturx/issues" },
+  "license": "MIT"
+}
