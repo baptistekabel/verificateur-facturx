@@ -55,7 +55,7 @@ export async function extraireXmlDuPdf(octets) {
     } else if (filtres && !/^\s*$/.test(filtres)) continue;
     const t = decodeur.decode(brut);
     contenus.push({ dict, t });
-    /* mise Ã  jour incrÃ©mentale : un XML ajoutÃ© plus loin dans le fichier remplace le prÃ©cÃ©dent */
+    /* mise à jour incrémentale : un XML ajouté plus loin dans le fichier remplace le précédent */
     if (estFactureXml(t)) res.xml = t.replace(/^\uFEFF/, "");
     const part = /pdfaid:part(?:>|=["'])(\d)/.exec(t);
     const conf = /pdfaid:conformance(?:>|=["'])([ABU])/i.exec(t);
